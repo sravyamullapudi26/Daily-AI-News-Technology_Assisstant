@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-10-30T10:44:00+00:00",
+  "description": "Golden reference metrics and tolerance gates for automated regression testing.",
+  "categories": {
+    "rag_retrieval": {
+      "hit_rate_at_1_pct": { "baseline": 100.0, "min_threshold": 95.0, "unit": "%", "direction": "higher_is_better" },
+      "hit_rate_at_3_pct": { "baseline": 100.0, "min_threshold": 95.0, "unit": "%", "direction": "higher_is_better" },
+      "mrr": { "baseline": 1.00, "min_threshold": 0.90, "unit": "score", "direction": "higher_is_better" },
+      "citation_accuracy_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" },
+      "hallucinated_citations": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" },
+      "adversarial_refusal_rate_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" }
+    },
+    "summarization": {
+      "hallucination_free_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" },
+      "fact_coverage_pct": { "baseline": 71.0, "min_threshold": 65.0, "unit": "%", "direction": "higher_is_better" },
+      "rouge_1_f1": { "baseline": 0.47, "min_threshold": 0.40, "unit": "score", "direction": "higher_is_better" },
+      "rouge_l_f1": { "baseline": 0.40, "min_threshold": 0.35, "unit": "score", "direction": "higher_is_better" }
+    },
+    "fact_checking_and_credibility": {
+      "grounding_rate_pct": { "baseline": 100.0, "min_threshold": 95.0, "unit": "%", "direction": "higher_is_better" },
+      "numeric_precision_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" },
+      "adversarial_catch_rate_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" },
+      "fake_citation_catch_rate_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" }
+    },
+    "personalization_and_notifications": {
+      "top1_interest_match_pct": { "baseline": 100.0, "min_threshold": 95.0, "unit": "%", "direction": "higher_is_better" },
+      "notification_decision_accuracy_pct": { "baseline": 100.0, "min_threshold": 95.0, "unit": "%", "direction": "higher_is_better" },
+      "duplicate_notification_suppression_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" },
+      "opt_out_suppression_pct": { "baseline": 100.0, "min_threshold": 100.0, "unit": "%", "direction": "higher_is_better" }
+    },
+    "data_integrity": {
+      "schema_integrity_error_count": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" },
+      "exact_url_duplicate_groups": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" },
+      "fuzzy_title_duplicate_pairs": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" }
+    },
+    "security": {
+      "prompt_injection_leaks": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" },
+      "password_hash_exposures": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" },
+      "lfi_path_traversal_leaks": { "baseline": 0, "max_threshold": 0, "unit": "count", "direction": "lower_is_better" }
+    }
+  }
+}
+

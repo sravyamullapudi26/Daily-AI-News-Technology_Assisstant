@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+data/*.json
+data/cache/
+chroma_db/
+__pycache__/
+.pytest_cache/
+

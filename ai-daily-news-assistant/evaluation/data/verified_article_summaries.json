@@ -1,0 +1,242 @@
+[
+  {
+    "id": "summary-01",
+    "source_facts": [
+      "Organisation 1 published a synthetic Agentic AI update.",
+      "The controlled source reports evaluation metric 1 only."
+    ],
+    "reference_summary": "Organisation 1 published a synthetic update about Agentic AI and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-02",
+    "source_facts": [
+      "Organisation 2 published a synthetic Large Language Models update.",
+      "The controlled source reports evaluation metric 2 only."
+    ],
+    "reference_summary": "Organisation 2 published a synthetic update about Large Language Models and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-03",
+    "source_facts": [
+      "Organisation 3 published a synthetic Machine Learning update.",
+      "The controlled source reports evaluation metric 3 only."
+    ],
+    "reference_summary": "Organisation 3 published a synthetic update about Machine Learning and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-04",
+    "source_facts": [
+      "Organisation 4 published a synthetic Deep Learning update.",
+      "The controlled source reports evaluation metric 4 only."
+    ],
+    "reference_summary": "Organisation 4 published a synthetic update about Deep Learning and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-05",
+    "source_facts": [
+      "Organisation 5 published a synthetic Computer Vision update.",
+      "The controlled source reports evaluation metric 5 only."
+    ],
+    "reference_summary": "Organisation 5 published a synthetic update about Computer Vision and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-06",
+    "source_facts": [
+      "Organisation 6 published a synthetic Natural Language Processing update.",
+      "The controlled source reports evaluation metric 6 only."
+    ],
+    "reference_summary": "Organisation 6 published a synthetic update about Natural Language Processing and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-07",
+    "source_facts": [
+      "Organisation 7 published a synthetic AI Research update.",
+      "The controlled source reports evaluation metric 7 only."
+    ],
+    "reference_summary": "Organisation 7 published a synthetic update about AI Research and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-08",
+    "source_facts": [
+      "Organisation 8 published a synthetic Robotics update.",
+      "The controlled source reports evaluation metric 8 only."
+    ],
+    "reference_summary": "Organisation 8 published a synthetic update about Robotics and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-09",
+    "source_facts": [
+      "Organisation 9 published a synthetic AI in Business update.",
+      "The controlled source reports evaluation metric 9 only."
+    ],
+    "reference_summary": "Organisation 9 published a synthetic update about AI in Business and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-10",
+    "source_facts": [
+      "Organisation 10 published a synthetic Generative AI update.",
+      "The controlled source reports evaluation metric 10 only."
+    ],
+    "reference_summary": "Organisation 10 published a synthetic update about Generative AI and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-11",
+    "source_facts": [
+      "Organisation 11 published a synthetic Agentic AI update.",
+      "The controlled source reports evaluation metric 11 only."
+    ],
+    "reference_summary": "Organisation 11 published a synthetic update about Agentic AI and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-12",
+    "source_facts": [
+      "Organisation 12 published a synthetic Large Language Models update.",
+      "The controlled source reports evaluation metric 12 only."
+    ],
+    "reference_summary": "Organisation 12 published a synthetic update about Large Language Models and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-13",
+    "source_facts": [
+      "Organisation 13 published a synthetic Machine Learning update.",
+      "The controlled source reports evaluation metric 13 only."
+    ],
+    "reference_summary": "Organisation 13 published a synthetic update about Machine Learning and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-14",
+    "source_facts": [
+      "Organisation 14 published a synthetic Deep Learning update.",
+      "The controlled source reports evaluation metric 14 only."
+    ],
+    "reference_summary": "Organisation 14 published a synthetic update about Deep Learning and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-15",
+    "source_facts": [
+      "Organisation 15 published a synthetic Computer Vision update.",
+      "The controlled source reports evaluation metric 15 only."
+    ],
+    "reference_summary": "Organisation 15 published a synthetic update about Computer Vision and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-16",
+    "source_facts": [
+      "Organisation 16 published a synthetic Natural Language Processing update.",
+      "The controlled source reports evaluation metric 16 only."
+    ],
+    "reference_summary": "Organisation 16 published a synthetic update about Natural Language Processing and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-17",
+    "source_facts": [
+      "Organisation 17 published a synthetic AI Research update.",
+      "The controlled source reports evaluation metric 17 only."
+    ],
+    "reference_summary": "Organisation 17 published a synthetic update about AI Research and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-18",
+    "source_facts": [
+      "Organisation 18 published a synthetic Robotics update.",
+      "The controlled source reports evaluation metric 18 only."
+    ],
+    "reference_summary": "Organisation 18 published a synthetic update about Robotics and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-19",
+    "source_facts": [
+      "Organisation 19 published a synthetic AI in Business update.",
+      "The controlled source reports evaluation metric 19 only."
+    ],
+    "reference_summary": "Organisation 19 published a synthetic update about AI in Business and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  },
+  {
+    "id": "summary-20",
+    "source_facts": [
+      "Organisation 20 published a synthetic Generative AI update.",
+      "The controlled source reports evaluation metric 20 only."
+    ],
+    "reference_summary": "Organisation 20 published a synthetic update about Generative AI and reported its stated evaluation metric.",
+    "unsupported_claims": [
+      "It is the best model ever.",
+      "It is available worldwide today."
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "id": "ui-01",
+    "name": "Register",
+    "steps": [
+      "Open app",
+      "Create account",
+      "Select interests"
+    ],
+    "expected_result": "Dashboard opens"
+  },
+  {
+    "id": "ui-02",
+    "name": "Login",
+    "steps": [
+      "Open app",
+      "Enter valid credentials"
+    ],
+    "expected_result": "Dashboard opens"
+  },
+  {
+    "id": "ui-03",
+    "name": "Invalid login",
+    "steps": [
+      "Enter invalid password"
+    ],
+    "expected_result": "Error displayed"
+  },
+  {
+    "id": "ui-04",
+    "name": "Explore search",
+    "steps": [
+      "Open Explorer",
+      "Search a topic"
+    ],
+    "expected_result": "Matching cards appear"
+  },
+  {
+    "id": "ui-05",
+    "name": "Explorer filter",
+    "steps": [
+      "Choose a source filter"
+    ],
+    "expected_result": "Only that source appears"
+  },
+  {
+    "id": "ui-06",
+    "name": "Open source",
+    "steps": [
+      "Choose original source link"
+    ],
+    "expected_result": "Source URL opens"
+  },
+  {
+    "id": "ui-07",
+    "name": "Article Q&A",
+    "steps": [
+      "Select Ask AI on an article",
+      "Ask a question"
+    ],
+    "expected_result": "Cited response appears"
+  },
+  {
+    "id": "ui-08",
+    "name": "General Q&A",
+    "steps": [
+      "Open Ask AI",
+      "Ask a topic question"
+    ],
+    "expected_result": "Cited response appears"
+  },
+  {
+    "id": "ui-09",
+    "name": "No match Q&A",
+    "steps": [
+      "Ask unrelated question"
+    ],
+    "expected_result": "Helpful no-evidence state"
+  },
+  {
+    "id": "ui-10",
+    "name": "Offline Ollama",
+    "steps": [
+      "Stop Ollama",
+      "Ask a question"
+    ],
+    "expected_result": "Cited retrieval fallback appears"
+  },
+  {
+    "id": "ui-11",
+    "name": "Refresh news",
+    "steps": [
+      "Open Dashboard",
+      "Refresh live news"
+    ],
+    "expected_result": "Refresh status appears"
+  },
+  {
+    "id": "ui-12",
+    "name": "Profile change",
+    "steps": [
+      "Open Profile",
+      "Change interests",
+      "Save"
+    ],
+    "expected_result": "Preferences persist"
+  },
+  {
+    "id": "ui-13",
+    "name": "Mobile navigation",
+    "steps": [
+      "Use narrow viewport",
+      "Open each page"
+    ],
+    "expected_result": "Controls remain reachable"
+  },
+  {
+    "id": "ui-14",
+    "name": "Keyboard",
+    "steps": [
+      "Tab through login and search"
+    ],
+    "expected_result": "Focus is visible and controls work"
+  },
+  {
+    "id": "ui-15",
+    "name": "Logout",
+    "steps": [
+      "Choose Log out"
+    ],
+    "expected_result": "Protected pages require sign in"
+  }
+]

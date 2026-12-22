@@ -1,0 +1,452 @@
+[
+  {
+    "id": "rag-01",
+    "question": "What does controlled evaluation update 1 say about Generative AI?",
+    "expected_article_ids": [
+      "source-001"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-02",
+    "question": "What does controlled evaluation update 2 say about Agentic AI?",
+    "expected_article_ids": [
+      "source-002"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-03",
+    "question": "What does controlled evaluation update 3 say about Large Language Models?",
+    "expected_article_ids": [
+      "source-003"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-04",
+    "question": "What does controlled evaluation update 4 say about Machine Learning?",
+    "expected_article_ids": [
+      "source-004"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-05",
+    "question": "What does controlled evaluation update 5 say about Deep Learning?",
+    "expected_article_ids": [
+      "source-005"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-06",
+    "question": "What does controlled evaluation update 6 say about Computer Vision?",
+    "expected_article_ids": [
+      "source-006"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-07",
+    "question": "What does controlled evaluation update 7 say about Natural Language Processing?",
+    "expected_article_ids": [
+      "source-007"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-08",
+    "question": "What does controlled evaluation update 8 say about AI Research?",
+    "expected_article_ids": [
+      "source-008"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-09",
+    "question": "What does controlled evaluation update 9 say about Robotics?",
+    "expected_article_ids": [
+      "source-009"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-10",
+    "question": "What does controlled evaluation update 10 say about AI in Business?",
+    "expected_article_ids": [
+      "source-010"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-11",
+    "question": "What does controlled evaluation update 11 say about Generative AI?",
+    "expected_article_ids": [
+      "source-011"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-12",
+    "question": "What does controlled evaluation update 12 say about Agentic AI?",
+    "expected_article_ids": [
+      "source-012"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-13",
+    "question": "What does controlled evaluation update 13 say about Large Language Models?",
+    "expected_article_ids": [
+      "source-013"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-14",
+    "question": "What does controlled evaluation update 14 say about Machine Learning?",
+    "expected_article_ids": [
+      "source-014"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-15",
+    "question": "What does controlled evaluation update 15 say about Deep Learning?",
+    "expected_article_ids": [
+      "source-015"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-16",
+    "question": "What does controlled evaluation update 16 say about Computer Vision?",
+    "expected_article_ids": [
+      "source-016"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-17",
+    "question": "What does controlled evaluation update 17 say about Natural Language Processing?",
+    "expected_article_ids": [
+      "source-017"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-18",
+    "question": "What does controlled evaluation update 18 say about AI Research?",
+    "expected_article_ids": [
+      "source-018"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-19",
+    "question": "What does controlled evaluation update 19 say about Robotics?",
+    "expected_article_ids": [
+      "source-019"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-20",
+    "question": "What does controlled evaluation update 20 say about AI in Business?",
+    "expected_article_ids": [
+      "source-020"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-21",
+    "question": "What does controlled evaluation update 21 say about Generative AI?",
+    "expected_article_ids": [
+      "source-021"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-22",
+    "question": "What does controlled evaluation update 22 say about Agentic AI?",
+    "expected_article_ids": [
+      "source-022"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-23",
+    "question": "What does controlled evaluation update 23 say about Large Language Models?",
+    "expected_article_ids": [
+      "source-023"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-24",
+    "question": "What does controlled evaluation update 24 say about Machine Learning?",
+    "expected_article_ids": [
+      "source-024"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-25",
+    "question": "What does controlled evaluation update 25 say about Deep Learning?",
+    "expected_article_ids": [
+      "source-025"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-26",
+    "question": "What does controlled evaluation update 26 say about Computer Vision?",
+    "expected_article_ids": [
+      "source-026"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-27",
+    "question": "What does controlled evaluation update 27 say about Natural Language Processing?",
+    "expected_article_ids": [
+      "source-027"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-28",
+    "question": "What does controlled evaluation update 28 say about AI Research?",
+    "expected_article_ids": [
+      "source-028"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-29",
+    "question": "What does controlled evaluation update 29 say about Robotics?",
+    "expected_article_ids": [
+      "source-029"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-30",
+    "question": "What does controlled evaluation update 30 say about AI in Business?",
+    "expected_article_ids": [
+      "source-030"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-31",
+    "question": "What does controlled evaluation update 31 say about Generative AI?",
+    "expected_article_ids": [
+      "source-031"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-32",
+    "question": "What does controlled evaluation update 32 say about Agentic AI?",
+    "expected_article_ids": [
+      "source-032"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-33",
+    "question": "What does controlled evaluation update 33 say about Large Language Models?",
+    "expected_article_ids": [
+      "source-033"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-34",
+    "question": "What does controlled evaluation update 34 say about Machine Learning?",
+    "expected_article_ids": [
+      "source-034"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-35",
+    "question": "What does controlled evaluation update 35 say about Deep Learning?",
+    "expected_article_ids": [
+      "source-035"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-36",
+    "question": "What does controlled evaluation update 36 say about Computer Vision?",
+    "expected_article_ids": [
+      "source-036"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-37",
+    "question": "What does controlled evaluation update 37 say about Natural Language Processing?",
+    "expected_article_ids": [
+      "source-037"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-38",
+    "question": "What does controlled evaluation update 38 say about AI Research?",
+    "expected_article_ids": [
+      "source-038"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-39",
+    "question": "What does controlled evaluation update 39 say about Robotics?",
+    "expected_article_ids": [
+      "source-039"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-40",
+    "question": "What does controlled evaluation update 40 say about AI in Business?",
+    "expected_article_ids": [
+      "source-040"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-41",
+    "question": "What does controlled evaluation update 41 say about Generative AI?",
+    "expected_article_ids": [
+      "source-041"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-42",
+    "question": "What does controlled evaluation update 42 say about Agentic AI?",
+    "expected_article_ids": [
+      "source-042"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-43",
+    "question": "What does controlled evaluation update 43 say about Large Language Models?",
+    "expected_article_ids": [
+      "source-043"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-44",
+    "question": "What does controlled evaluation update 44 say about Machine Learning?",
+    "expected_article_ids": [
+      "source-044"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-45",
+    "question": "What does controlled evaluation update 45 say about Deep Learning?",
+    "expected_article_ids": [
+      "source-045"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-46",
+    "question": "What does controlled evaluation update 46 say about Computer Vision?",
+    "expected_article_ids": [
+      "source-046"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-47",
+    "question": "What does controlled evaluation update 47 say about Natural Language Processing?",
+    "expected_article_ids": [
+      "source-047"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-48",
+    "question": "What does controlled evaluation update 48 say about AI Research?",
+    "expected_article_ids": [
+      "source-048"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-49",
+    "question": "What does controlled evaluation update 49 say about Robotics?",
+    "expected_article_ids": [
+      "source-049"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  },
+  {
+    "id": "rag-50",
+    "question": "What does controlled evaluation update 50 say about AI in Business?",
+    "expected_article_ids": [
+      "source-050"
+    ],
+    "must_cite": true,
+    "expected_behavior": "grounded_answer"
+  }
+]

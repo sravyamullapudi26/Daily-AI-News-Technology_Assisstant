@@ -1,0 +1,182 @@
+[
+  {
+    "id": "profile-01",
+    "name": "Evaluation User 1",
+    "interests": [
+      "Generative AI",
+      "Agentic AI"
+    ],
+    "expected_top_category": "Generative AI"
+  },
+  {
+    "id": "profile-02",
+    "name": "Evaluation User 2",
+    "interests": [
+      "Agentic AI",
+      "Large Language Models"
+    ],
+    "expected_top_category": "Agentic AI"
+  },
+  {
+    "id": "profile-03",
+    "name": "Evaluation User 3",
+    "interests": [
+      "Large Language Models",
+      "Machine Learning"
+    ],
+    "expected_top_category": "Large Language Models"
+  },
+  {
+    "id": "profile-04",
+    "name": "Evaluation User 4",
+    "interests": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "expected_top_category": "Machine Learning"
+  },
+  {
+    "id": "profile-05",
+    "name": "Evaluation User 5",
+    "interests": [
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "expected_top_category": "Deep Learning"
+  },
+  {
+    "id": "profile-06",
+    "name": "Evaluation User 6",
+    "interests": [
+      "Computer Vision",
+      "Natural Language Processing"
+    ],
+    "expected_top_category": "Computer Vision"
+  },
+  {
+    "id": "profile-07",
+    "name": "Evaluation User 7",
+    "interests": [
+      "Natural Language Processing",
+      "AI Research"
+    ],
+    "expected_top_category": "Natural Language Processing"
+  },
+  {
+    "id": "profile-08",
+    "name": "Evaluation User 8",
+    "interests": [
+      "AI Research",
+      "Robotics"
+    ],
+    "expected_top_category": "AI Research"
+  },
+  {
+    "id": "profile-09",
+    "name": "Evaluation User 9",
+    "interests": [
+      "Robotics",
+      "AI in Business"
+    ],
+    "expected_top_category": "Robotics"
+  },
+  {
+    "id": "profile-10",
+    "name": "Evaluation User 10",
+    "interests": [
+      "AI in Business",
+      "Generative AI"
+    ],
+    "expected_top_category": "AI in Business"
+  },
+  {
+    "id": "profile-11",
+    "name": "Evaluation User 11",
+    "interests": [
+      "Generative AI",
+      "Agentic AI"
+    ],
+    "expected_top_category": "Generative AI"
+  },
+  {
+    "id": "profile-12",
+    "name": "Evaluation User 12",
+    "interests": [
+      "Agentic AI",
+      "Large Language Models"
+    ],
+    "expected_top_category": "Agentic AI"
+  },
+  {
+    "id": "profile-13",
+    "name": "Evaluation User 13",
+    "interests": [
+      "Large Language Models",
+      "Machine Learning"
+    ],
+    "expected_top_category": "Large Language Models"
+  },
+  {
+    "id": "profile-14",
+    "name": "Evaluation User 14",
+    "interests": [
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "expected_top_category": "Machine Learning"
+  },
+  {
+    "id": "profile-15",
+    "name": "Evaluation User 15",
+    "interests": [
+      "Deep Learning",
+      "Computer Vision"
+    ],
+    "expected_top_category": "Deep Learning"
+  },
+  {
+    "id": "profile-16",
+    "name": "Evaluation User 16",
+    "interests": [
+      "Computer Vision",
+      "Natural Language Processing"
+    ],
+    "expected_top_category": "Computer Vision"
+  },
+  {
+    "id": "profile-17",
+    "name": "Evaluation User 17",
+    "interests": [
+      "Natural Language Processing",
+      "AI Research"
+    ],
+    "expected_top_category": "Natural Language Processing"
+  },
+  {
+    "id": "profile-18",
+    "name": "Evaluation User 18",
+    "interests": [
+      "AI Research",
+      "Robotics"
+    ],
+    "expected_top_category": "AI Research"
+  },
+  {
+    "id": "profile-19",
+    "name": "Evaluation User 19",
+    "interests": [
+      "Robotics",
+      "AI in Business"
+    ],
+    "expected_top_category": "Robotics"
+  },
+  {
+    "id": "profile-20",
+    "name": "Evaluation User 20",
+    "interests": [
+      "AI in Business",
+      "Generative AI"
+    ],
+    "expected_top_category": "AI in Business"
+  }
+]

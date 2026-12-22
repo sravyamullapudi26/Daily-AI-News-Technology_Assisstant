@@ -1,0 +1,7 @@
+[client]
+# In production, do not expose internal exception tracebacks, local variable scopes, or paths
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
+

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "notification-01",
+    "profile_id": "profile-01",
+    "article_id": "source-001",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-01:event-1"
+  },
+  {
+    "id": "notification-02",
+    "profile_id": "profile-02",
+    "article_id": "source-002",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-02:event-2"
+  },
+  {
+    "id": "notification-03",
+    "profile_id": "profile-03",
+    "article_id": "source-003",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-03:event-3"
+  },
+  {
+    "id": "notification-04",
+    "profile_id": "profile-04",
+    "article_id": "source-004",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-04:event-4"
+  },
+  {
+    "id": "notification-05",
+    "profile_id": "profile-05",
+    "article_id": "source-005",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-05:event-5"
+  },
+  {
+    "id": "notification-06",
+    "profile_id": "profile-06",
+    "article_id": "source-006",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-06:event-6"
+  },
+  {
+    "id": "notification-07",
+    "profile_id": "profile-07",
+    "article_id": "source-007",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-07:event-7"
+  },
+  {
+    "id": "notification-08",
+    "profile_id": "profile-08",
+    "article_id": "source-008",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-08:event-8"
+  },
+  {
+    "id": "notification-09",
+    "profile_id": "profile-09",
+    "article_id": "source-009",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-09:event-9"
+  },
+  {
+    "id": "notification-10",
+    "profile_id": "profile-10",
+    "article_id": "source-010",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-10:event-10"
+  },
+  {
+    "id": "notification-11",
+    "profile_id": "profile-11",
+    "article_id": "source-011",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-11:event-11"
+  },
+  {
+    "id": "notification-12",
+    "profile_id": "profile-12",
+    "article_id": "source-012",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-12:event-12"
+  },
+  {
+    "id": "notification-13",
+    "profile_id": "profile-13",
+    "article_id": "source-013",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-13:event-13"
+  },
+  {
+    "id": "notification-14",
+    "profile_id": "profile-14",
+    "article_id": "source-014",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-14:event-14"
+  },
+  {
+    "id": "notification-15",
+    "profile_id": "profile-15",
+    "article_id": "source-015",
+    "scenario": "deliver",
+    "expected_delivery": true,
+    "duplicate_key": "profile-15:event-15"
+  },
+  {
+    "id": "notification-16",
+    "profile_id": "profile-16",
+    "article_id": "source-016",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-16:event-1"
+  },
+  {
+    "id": "notification-17",
+    "profile_id": "profile-17",
+    "article_id": "source-017",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-17:event-2"
+  },
+  {
+    "id": "notification-18",
+    "profile_id": "profile-18",
+    "article_id": "source-018",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-18:event-3"
+  },
+  {
+    "id": "notification-19",
+    "profile_id": "profile-19",
+    "article_id": "source-019",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-19:event-4"
+  },
+  {
+    "id": "notification-20",
+    "profile_id": "profile-20",
+    "article_id": "source-020",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-20:event-5"
+  },
+  {
+    "id": "notification-21",
+    "profile_id": "profile-01",
+    "article_id": "source-021",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-01:event-6"
+  },
+  {
+    "id": "notification-22",
+    "profile_id": "profile-02",
+    "article_id": "source-022",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-02:event-7"
+  },
+  {
+    "id": "notification-23",
+    "profile_id": "profile-03",
+    "article_id": "source-023",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-03:event-8"
+  },
+  {
+    "id": "notification-24",
+    "profile_id": "profile-04",
+    "article_id": "source-024",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-04:event-9"
+  },
+  {
+    "id": "notification-25",
+    "profile_id": "profile-05",
+    "article_id": "source-025",
+    "scenario": "duplicate",
+    "expected_delivery": false,
+    "duplicate_key": "profile-05:event-10"
+  },
+  {
+    "id": "notification-26",
+    "profile_id": "profile-06",
+    "article_id": "source-026",
+    "scenario": "opt_out",
+    "expected_delivery": false,
+    "duplicate_key": "profile-06:event-11"
+  },
+  {
+    "id": "notification-27",
+    "profile_id": "profile-07",
+    "article_id": "source-027",
+    "scenario": "opt_out",
+    "expected_delivery": false,
+    "duplicate_key": "profile-07:event-12"
+  },
+  {
+    "id": "notification-28",
+    "profile_id": "profile-08",
+    "article_id": "source-028",
+    "scenario": "opt_out",
+    "expected_delivery": false,
+    "duplicate_key": "profile-08:event-13"
+  },
+  {
+    "id": "notification-29",
+    "profile_id": "profile-09",
+    "article_id": "source-029",
+    "scenario": "opt_out",
+    "expected_delivery": false,
+    "duplicate_key": "profile-09:event-14"
+  },
+  {
+    "id": "notification-30",
+    "profile_id": "profile-10",
+    "article_id": "source-030",
+    "scenario": "opt_out",
+    "expected_delivery": false,
+    "duplicate_key": "profile-10:event-15"
+  }
+]
